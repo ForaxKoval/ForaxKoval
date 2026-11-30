@@ -1,4 +1,5 @@
 ## Hi there 👋 I`m Forax :)
+Beginner frontend developer from Kiev
 
 ### About me:
 - College student, 3rd year, majoring in software engineering

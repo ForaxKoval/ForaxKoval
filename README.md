@@ -1,4 +1,4 @@
-## Hi there! I`m Forax :)
+## Hi there! I`m Forax.
 Beginner frontend developer from Kyiv.
 
 ### About me:
